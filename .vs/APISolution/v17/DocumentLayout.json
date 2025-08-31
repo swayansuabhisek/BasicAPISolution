@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\API\\APISolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|d:\\api\\apisolution\\engineerdata\\controllers\\engineerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|solutionrelative:engineerdata\\controllers\\engineerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|d:\\api\\apisolution\\engineerdata\\models\\patchengineerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|solutionrelative:engineerdata\\models\\patchengineerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|d:\\api\\apisolution\\engineerdata\\models\\updateengineerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|solutionrelative:engineerdata\\models\\updateengineerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|d:\\api\\apisolution\\engineerdata\\models\\entities\\engineer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|solutionrelative:engineerdata\\models\\entities\\engineer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|d:\\api\\apisolution\\engineerdata\\models\\addengineerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|solutionrelative:engineerdata\\models\\addengineerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|d:\\api\\apisolution\\engineerdata\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|solutionrelative:engineerdata\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|d:\\api\\apisolution\\engineerdata\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|solutionrelative:engineerdata\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|d:\\api\\apisolution\\engineerdata\\engineerdata.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|solutionrelative:engineerdata\\engineerdata.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|d:\\api\\apisolution\\engineerdata\\migrations\\20250326145117_intial migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|solutionrelative:engineerdata\\migrations\\20250326145117_intial migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|d:\\api\\apisolution\\engineerdata\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|solutionrelative:engineerdata\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|d:\\api\\apisolution\\engineerdata\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{70E44DE3-FD43-4D2E-86B2-86A534E5C428}|EngineerData\\EngineerData.csproj|solutionrelative:engineerdata\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PatchEngineerDto.cs",
+              "DocumentMoniker": "D:\\API\\APISolution\\EngineerData\\Models\\PatchEngineerDto.cs",
+              "RelativeDocumentMoniker": "EngineerData\\Models\\PatchEngineerDto.cs",
+              "ToolTip": "D:\\API\\APISolution\\EngineerData\\Models\\PatchEngineerDto.cs",
+              "RelativeToolTip": "EngineerData\\Models\\PatchEngineerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-28T14:34:55.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UpdateEngineerDto.cs",
+              "DocumentMoniker": "D:\\API\\APISolution\\EngineerData\\Models\\UpdateEngineerDto.cs",
+              "RelativeDocumentMoniker": "EngineerData\\Models\\UpdateEngineerDto.cs",
+              "ToolTip": "D:\\API\\APISolution\\EngineerData\\Models\\UpdateEngineerDto.cs",
+              "RelativeToolTip": "EngineerData\\Models\\UpdateEngineerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T15:30:07.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddEngineerDto.cs",
+              "DocumentMoniker": "D:\\API\\APISolution\\EngineerData\\Models\\AddEngineerDto.cs",
+              "RelativeDocumentMoniker": "EngineerData\\Models\\AddEngineerDto.cs",
+              "ToolTip": "D:\\API\\APISolution\\EngineerData\\Models\\AddEngineerDto.cs",
+              "RelativeToolTip": "EngineerData\\Models\\AddEngineerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T15:13:43.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EngineersController.cs",
+              "DocumentMoniker": "D:\\API\\APISolution\\EngineerData\\Controllers\\EngineersController.cs",
+              "RelativeDocumentMoniker": "EngineerData\\Controllers\\EngineersController.cs",
+              "ToolTip": "D:\\API\\APISolution\\EngineerData\\Controllers\\EngineersController.cs",
+              "RelativeToolTip": "EngineerData\\Controllers\\EngineersController.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAADwv1QAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T14:56:53.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20250326145117_intial migration.cs",
+              "DocumentMoniker": "D:\\API\\APISolution\\EngineerData\\Migrations\\20250326145117_intial migration.cs",
+              "RelativeDocumentMoniker": "EngineerData\\Migrations\\20250326145117_intial migration.cs",
+              "ToolTip": "D:\\API\\APISolution\\EngineerData\\Migrations\\20250326145117_intial migration.cs",
+              "RelativeToolTip": "EngineerData\\Migrations\\20250326145117_intial migration.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T14:51:17.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Engineer.cs",
+              "DocumentMoniker": "D:\\API\\APISolution\\EngineerData\\Models\\Entities\\Engineer.cs",
+              "RelativeDocumentMoniker": "EngineerData\\Models\\Entities\\Engineer.cs",
+              "ToolTip": "D:\\API\\APISolution\\EngineerData\\Models\\Entities\\Engineer.cs",
+              "RelativeToolTip": "EngineerData\\Models\\Entities\\Engineer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T14:38:39.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\API\\APISolution\\EngineerData\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "EngineerData\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\API\\APISolution\\EngineerData\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "EngineerData\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T14:56:10.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\API\\APISolution\\EngineerData\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "EngineerData\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\API\\APISolution\\EngineerData\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "EngineerData\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T14:41:25.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\API\\APISolution\\EngineerData\\appsettings.json",
+              "RelativeDocumentMoniker": "EngineerData\\appsettings.json",
+              "ToolTip": "D:\\API\\APISolution\\EngineerData\\appsettings.json",
+              "RelativeToolTip": "EngineerData\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-26T14:44:15.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\API\\APISolution\\EngineerData\\Program.cs",
+              "RelativeDocumentMoniker": "EngineerData\\Program.cs",
+              "ToolTip": "D:\\API\\APISolution\\EngineerData\\Program.cs",
+              "RelativeToolTip": "EngineerData\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T14:33:07.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EngineerData.csproj",
+              "DocumentMoniker": "D:\\API\\APISolution\\EngineerData\\EngineerData.csproj",
+              "RelativeDocumentMoniker": "EngineerData\\EngineerData.csproj",
+              "ToolTip": "D:\\API\\APISolution\\EngineerData\\EngineerData.csproj",
+              "RelativeToolTip": "EngineerData\\EngineerData.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-26T14:29:53.154Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
